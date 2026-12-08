@@ -2,7 +2,7 @@ from PIL import Image, ImageEnhance
 import random
 import math
 import numpy as np
-chemin_image = r"C:\Users\lecor\OneDrive\Images\onizuka.jpg"
+chemin_image = r"C:\Users\lecor\OneDrive\Images\onizuka.jpg" #LE LIEN DE VOTRE IMAGE
 image_base = Image.open(chemin_image).convert("RGB")
 l, L = image_base.size
 
@@ -113,7 +113,7 @@ for i in range(total_frames):
 
     frames.append(dit)
 
-# Sauvegarder en GIF animé
+# Sauvegarde en GIF (anima3.gif)
 frames[0].save(
     "anima3.gif",
     save_all=True,
